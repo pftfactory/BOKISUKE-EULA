@@ -1,0 +1,2 @@
+# BOKISUKE-EULA
+BOKISUKEの利用規約
